@@ -1,4 +1,4 @@
-# trmnl-com
+# TRMNL
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,135 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-trmnl-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://trmnl.com/
+TRMNL (TRMNL Holdings LLC) builds ePaper dashboard devices that provide focused, glanceable information without distraction. Founded in 2023, the company offers a developer platform for creating plugins, integrations, and custom displays. Their mission is to enhance productivity while respecting user privacy, storing minimal data and encrypting credentials. The platform includes open-source firmware, a CLI, and extensive documentation for both hobbyists and enterprises.
+
+**Areas:** ePaper · Dashboard · Open Source
+
+## TRMNL on APIs.io
+
+Everything profiled for TRMNL is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trmnl-com/](https://apis.io/providers/trmnl-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [TRMNL API](https://apis.io/apis/trmnl-com/trmnl-api/) — API for TRMNL platform providing plugin and integration capabilities.
+- [TRMNL API](https://apis.io/apis/trmnl-com/trmnl-com-api/) — TRMNL API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-27); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiDevicesResponse](https://apis.io/schemas/trmnl-com/trmnl-com-get-api-devices-response/)
+- [GetApiDisplayCurrentResponse](https://apis.io/schemas/trmnl-com/trmnl-com-get-api-display-current-response/)
+- [GetRecipesJsonResponse](https://apis.io/schemas/trmnl-com/trmnl-com-get-recipes-json-response/)
+- [PostApiAsyncCallbacksAsdfqwerty1234Request](https://apis.io/schemas/trmnl-com/trmnl-com-post-api-async-callbacks-asdfqwerty1234-request/)
+- [PostOidcTokenRequest](https://apis.io/schemas/trmnl-com/trmnl-com-post-oidc-token-request/)
+- [PostOidcTokenResponse](https://apis.io/schemas/trmnl-com/trmnl-com-post-oidc-token-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Trmnl Com Context](https://apis.io/jsonld/trmnl-com/trmnl-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [TRMNL API Rules](https://apis.io/rules/trmnl-com/trmnl-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [TRMNL Authentication](https://apis.io/security/trmnl-com/trmnl-com-authentication/)
+- [TRMNL Domain Security](https://apis.io/security/trmnl-com/trmnl-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [TRMNL Plans Pricing](https://apis.io/plans/trmnl-com/trmnl-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [TRMNL Rate Limits](https://apis.io/rate-limits/trmnl-com/trmnl-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://trmnl.com/)
+- [Documentation](https://docs.trmnl.com/)
+- [Getting started](https://docs.trmnl.com/go/partners/getting-started)
+- [API reference](https://trmnl.com/api-docs)
+- [Support](https://help.trmnl.com)
+- [Blog](https://trmnl.com/blog)
+- [Terms of service](https://trmnl.com/terms)
+- [Privacy policy](https://trmnl.com/privacy)
+- [GitHub](https://github.com/usetrmnl)
+
+## API Evangelist rating
+
+**Kin Score 60.7** — strong · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 62.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 36.2 |
+| Developer ergonomics | 64.3 |
+| Access clarity | 50.6 |
+
+**Agent readiness 39.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | platform (partial credit) |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trmnl-com/](https://apis.io/providers/trmnl-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TRMNL: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/trmnl-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
